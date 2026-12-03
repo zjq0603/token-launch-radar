@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="sweep" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Token Launch Radar</h1>
+      <p class="tagline">Every protocol that records no token yet, ranked by what its launch would be worth — and how to farm it before it lands.</p>
+    </div>
+  </div>
+  <div class="mast-stats" id="mast-stats"></div>
+</header>
+
+<nav class="views" id="views">
+  <a href="#/" data-view="board">The board</a>
+  <a href="#/live" data-view="live">Already trading</a>
+  <a href="#/method" data-view="method">How the value is figured</a>
+</nav>
+
+<main id="app" aria-busy="true"></main>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
